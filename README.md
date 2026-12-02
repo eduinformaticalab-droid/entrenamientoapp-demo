@@ -63,6 +63,4 @@ También quedan pendientes una compilación limpia con Gradle, Lint y la suite i
 
 ## Contacto
 
-Proyecto de **[Eduardo Beceiro Fernández](https://github.com/eduinformaticalab-droid)**, Técnico Superior en Desarrollo de Aplicaciones Multiplataforma.
-
-Puedo compartir una demo o una muestra de código durante el proceso de selección.
+Proyecto de **(https://github.com/eduinformaticalab-droid)**
